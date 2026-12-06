@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تقرير بحثي مبسط عن لغة JavaScript ودورها في جعل صفحات الويب تفاعلية">
+  <title>JavaScript ودورها في جعل صفحات الويب تفاعلية</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="javascript.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="القائمة الرئيسية">
+      <a class="brand" href="#home">ويب تفاعلي</a>
+      <div class="nav-links">
+        <a href="#intro">المقدمة</a>
+        <a href="#basics">الأساسيات</a>
+        <a href="#uses">الاستخدامات</a>
+        <a href="#importance">الأهمية</a>
+        <a href="#challenges">التحديات</a>
+      </div>
+      
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="eyebrow">تقرير بحثي مبسط</span>
+        <h1>لغة JavaScript<br><span>ودورها في جعل صفحات الويب تفاعلية</span></h1>
+        <p class="hero-description">تعرف على لغة JavaScript، وكيف تعمل مع HTML وCSS لتحويل صفحات الويب من صفحات ثابتة إلى صفحات تستجيب للمستخدم.</p>
+        <div class="student-info">
+          <span>إعداد: مروان محمد سيد علي</span>
+          <span>الكود الجامعي: 2502963</span>
+          <span>سكشن: 134</span>
+        </div>
+        <button class="primary-button" id="welcomeButton" type="button">اضغط هنا للترحيب</button>
+        <p id="welcomeMessage" class="welcome-message" role="status" aria-live="polite"></p>
+      </div>
+      <div class="hero-decoration" aria-hidden="true">JS</div>
+    </section>
+
+    <section class="section container" id="intro">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <div><p class="eyebrow">أولاً</p><h2>المقدمة</h2></div>
+      </div>
+      <article class="content-card">
+        <p>أصبحت مواقع الويب جزءًا أساسيًا من حياتنا اليومية، حيث نستخدمها في التعليم والتسوق والتواصل والحصول على المعلومات. وتعتمد مواقع الويب على مجموعة من التقنيات التي تعمل معًا لتقديم تجربة مميزة للمستخدم، ومن أهم هذه التقنيات HTML وCSS وJavaScript.</p>
+        <p>تُستخدم لغة HTML لإنشاء الهيكل الأساسي لصفحة الويب، بينما تُستخدم لغة CSS لتنسيق الصفحة وتحديد الألوان والخطوط والتصميم. أما لغة JavaScript فتُستخدم لإضافة التفاعل إلى الصفحات، مما يسمح لها بالاستجابة لأوامر المستخدم وتنفيذ وظائف مختلفة.</p>
+        <p>يهدف هذا التقرير إلى توضيح مفهوم لغة JavaScript، وأهميتها في تطوير مواقع الويب، واستخداماتها الأساسية، مع تقديم أمثلة مبسطة توضح دورها في تحويل صفحات الويب من صفحات ثابتة إلى صفحات تفاعلية.</p>
+      </article>
+    </section>
+
+    <section class="section container" id="basics">
+      <div class="section-heading">
+        <span class="section-number">02</span>
+        <div><p class="eyebrow">ثانياً</p><h2>ما هي JavaScript؟</h2></div>
+      </div>
+      <article class="content-card">
+        <p>JavaScript هي لغة برمجة تُستخدم بشكل واسع في تطوير مواقع الويب، وتساعد على إضافة الحركة والتفاعل والوظائف المختلفة إلى صفحات المواقع.</p>
+        <p>فعلى سبيل المثال، عند الضغط على زر في أحد المواقع لعرض رسالة، أو عند إدخال بيانات في نموذج والتحقق من صحتها، يمكن استخدام JavaScript لتنفيذ هذه الوظائف. ولا يقتصر استخدامها على المتصفحات فقط، بل يمكن استخدامها أيضًا في تطوير تطبيقات الخوادم باستخدام بيئات تشغيل مثل Node.js.</p>
+      </article>
+<h3 class="subheading">الفرق بين HTML وCSS وJavaScript</h3>
+      <div class="technology-grid">
+        <article class="tech-card html-card"><span class="tech-icon">HTML</span><h3>بناء الهيكل</h3><p>مسؤولة عن بناء هيكل الصفحة، مثل العناوين والفقرات والأزرار والصور.</p></article>
+        <article class="tech-card css-card"><span class="tech-icon">CSS</span><h3>المظهر والتنسيق</h3><p>مسؤولة عن المظهر والتنسيق، مثل الألوان وحجم الخطوط والمسافات وترتيب العناصر.</p></article>
+        <article class="tech-card js-card"><span class="tech-icon">JS</span><h3>التفاعل</h3><p>مسؤولة عن التفاعل وتنفيذ الأوامر، مثل الاستجابة للنقرات وتغيير محتوى الصفحة والتحقق من البيانات.</p></article>
+      </div>
+      <aside class="note"><strong>مثال مبسط:</strong> في صفحة تسجيل الدخول، تُستخدم HTML لإنشاء حقول اسم المستخدم وكلمة المرور، وتُستخدم CSS لتنسيق الحقول والزر، بينما يمكن استخدام JavaScript للتحقق من إدخال البيانات وإظهار رسالة للمستخدم.</aside>
+    </section>
+
+    <section class="section container" id="uses">
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <div><p class="eyebrow">ثالثاً</p><h2>كيف تجعل JavaScript صفحات الويب تفاعلية؟</h2></div>
+      </div>
+      <p class="section-intro">تعمل JavaScript من خلال كتابة أوامر برمجية تُنفذ عند حدوث أحداث معينة أو عند تحقق شروط محددة. ومن أهم طرق استخدامها:</p>
+      <div class="feature-list">
+        <article class="feature-item"><span>01</span><div><h3>الاستجابة لنقرات المستخدم</h3><p>يمكن جعل الزر ينفذ أمراً معيناً عند الضغط عليه، مثل عرض رسالة ترحيب أو إظهار معلومات إضافية.</p></div></article>
+        <article class="feature-item"><span>02</span><div><h3>تغيير محتوى الصفحة</h3><p>تستطيع JavaScript تغيير النصوص والصور وبعض عناصر الصفحة دون الحاجة إلى إعادة تحميل الصفحة بالكامل في كثير من الحالات.</p></div></article>
+        <article class="feature-item"><span>03</span><div><h3>التحقق من البيانات</h3><p>تُستخدم JavaScript للتحقق من بعض البيانات التي يُدخلها المستخدم، مثل التأكد من كتابة البريد الإلكتروني أو عدم ترك الحقول المطلوبة فارغة. ويجب أيضًا التحقق من البيانات على الخادم عند الحاجة.</p></div></article>
+        <article class="feature-item"><span>04</span><div><h3>إنشاء عناصر تفاعلية</h3><p>يمكن استخدامها في إنشاء القوائم المنسدلة، ومعارض الصور، والعدادات، والاختبارات الإلكترونية، وبعض أجزاء المتاجر الإلكترونية.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section container" id="example">
+      <div class="section-heading">
+        <span class="section-number">04</span>
+        <div><p class="eyebrow">مثال عملي</p><h2>جرّب التفاعل بنفسك</h2></div>
+      </div>
+      <div class="demo-card">
+        <div>
+          <h3>مثال على استخدام JavaScript</h3>
+          <p>اضغط على الزر لتغيير النص المعروض داخل الصفحة، دون إعادة تحميلها.</p>
+        </div>
+        <div class="demo-interaction">
+          <p id="demoText" class="demo-text">مرحباً بك في موقعي</p>
+          <button id="demoButton" class="primary-button" type="button">غيّر الرسالة</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="importance">
+      <div class="section-heading">
+        <span class="section-number">05</span>
+        <div><p class="eyebrow">خامساً</p><h2>أهمية JavaScript في تطوير مواقع الويب</h2></div>
+      </div>
+      <div class="importance-grid">
+        <article class="small-card"><h3>تحسين تجربة المستخدم</h3><p>من خلال جعل الموقع يستجيب لأوامر المستخدم بسرعة وسهولة.</p></article>
+        <article class="small-card"><h3>زيادة التفاعل</h3><p>تسمح للمستخدم بالتعامل مع عناصر الصفحة بدلاً من الاكتفاء بقراءة المحتوى.</p></article>
+        <article class="small-card"><h3>تطوير تطبيقات الويب الحديثة</h3><p>تُستخدم في إنشاء تطبيقات مثل لوحات التحكم والمنصات التعليمية والمتاجر الإلكترونية.</p></article>
+        <article class="small-card"><h3>العمل مع تقنيات أخرى</h3><p>تتكامل مع HTML وCSS، ويمكن استخدامها مع مكتبات وأطر عمل مثل React لتطوير واجهات المستخدم.</p></article>
+        <article class="small-card"><h3>تعدد مجالات الاستخدام</h3><p>يمكن استخدامها في تطوير واجهات المواقع وبعض تطبيقات الخوادم، مما يجعلها من اللغات المهمة في مجال البرمجيات.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="challenges">
+      <div class="section-heading">
+        <span class="section-number">06</span>
+        <div><p class="eyebrow">سادساً</p><h2>بعض التحديات المرتبطة باستخدام JavaScript</h2></div>
+      </div>
+      <article class="section container" id="challenges">
+      <div class="section-heading">
+        <span class="section-number">06</span>
+        <div><p class="eyebrow">سادساً</p><h2>بعض التحديات المرتبطة باستخدام JavaScript</h2></div>
+      </div>
+      <article class="content-card">
+        <p>على الرغم من أهمية JavaScript، فإن استخدامها قد يصاحبه بعض التحديات، مثل وجود أخطاء في كتابة الأكواد، وصعوبة تنظيم المشروعات الكبيرة دون اتباع أساليب برمجية جيدة.</p>
+        <p>كما يجب الاهتمام بأمان المواقع وعدم الاعتماد على المتصفح وحده في حماية البيانات أو التحقق من صحة العمليات الحساسة.</p>
+        <p>ويمكن التغلب على كثير من هذه التحديات من خلال التعلم المستمر، وكتابة أكواد منظمة، واختبار البرامج، والرجوع إلى المصادر التعليمية الموثوقة.</p>
+      </article>
+    </section>
+
+    <section class="section container" id="references">
+      <div class="section-heading">
+        <span class="section-number">07</span>
+        <div><p class="eyebrow">ثالثاً</p><h2>المراجع</h2></div>
+      </div>
+      <ol class="references-list">
+        <li><strong>MDN Web Docs</strong> — دليل JavaScript، مؤسسة Mozilla. <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide" target="_blank" rel="noopener noreferrer">زيارة المرجع</a></li>
+        <li><strong>MDN Web Docs</strong> — مقدمة عن JavaScript. <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting" target="_blank" rel="noopener noreferrer">زيارة المرجع</a></li>
+        <li><strong>W3Schools</strong> — شرح JavaScript وأمثلتها العملية. <a href="https://www.w3schools.com/js/" target="_blank" rel="noopener noreferrer">زيارة المرجع</a></li>
+        <li><strong>Node.js</strong> — الموقع الرسمي للتعرف على بيئة تشغيل JavaScript. <a href="https://nodejs.org/en/learn" target="_blank" rel="noopener noreferrer">زيارة المرجع</a></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container"><p>إعداد: مروان محمد سيد علي · 2502963</p><p>صفحة بحثية تعليمية عن JavaScript</p></div>
+  </footer>
+</body>
+</html>
+        
